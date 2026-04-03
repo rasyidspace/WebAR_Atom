@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="mekanikakuantum_mark" size="0.100000 0.100000" />
+    <ImageTarget name="neilsbohr_mark" size="0.100000 0.100000" />
+    <ImageTarget name="rutherford_mark" size="0.100000 0.100000" />
+    <ImageTarget name="thomson_mark" size="0.100000 0.100000" />
+    <ImageTarget name="dalton_mark" size="0.100000 0.100000" />
+  </Tracking>
+</QCARConfig>
